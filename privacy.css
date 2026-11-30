@@ -139,7 +139,7 @@ li {
     .header {
         height: auto;
         min-height: 58px;
-        justify-content: end;
+        justify-content: center;
         font-size: 13px;
         padding: 9px 0;
         box-sizing: border-box;
