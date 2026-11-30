@@ -54,7 +54,7 @@ body {
 .headerButton {
     cursor: pointer;
     color: #ACACAC;
-    text-decoration: none;    
+    text-decoration: none;
 }
 
 .background {
@@ -142,7 +142,10 @@ body {
     height: auto;
 }
 
-#Line1, #Line2, #ticketSquareShape, #buynow {
+#Line1,
+#Line2,
+#ticketSquareShape,
+#buynow {
     cursor: pointer;
 }
 
@@ -156,9 +159,77 @@ body {
     cursor: text;
 }
 
-#Line1:hover ~ #ticketSquareShape,
-#Line2:hover ~ #ticketSquareShape,
-#buynow:hover ~ #ticketSquareShape,
+#Line1:hover~#ticketSquareShape,
+#Line2:hover~#ticketSquareShape,
+#buynow:hover~#ticketSquareShape,
 #ticketSquareShape:hover {
     transform: rotate(11deg);
+}
+
+@media (max-width: 700px) {
+    .header {
+        height: auto;
+        min-height: 58px;
+        justify-content: end;
+        font-size: 13px;
+        padding: 9px 0;
+        box-sizing: border-box;
+        background: #000000b9;
+    }
+
+    .headerButtons {
+        width: min(94vw, 430px);
+        padding: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 7px 14px;
+    }
+
+    .heroBanner,
+    .background,
+    .overlay {
+        height: 72svh;
+    }
+
+    .title {
+        font-size: clamp(56px, 17vw, 86px);
+        text-align: center;
+        line-height: .9;
+        margin: 0 7vw;
+    }
+
+    .ticketsSection {
+        height: 46svh;
+        min-height: 275px;
+    }
+
+    .ticketSquare {
+        width: 86vw;
+    }
+
+    .footer {
+        height: auto;
+        min-height: 150px;
+        padding: 24px 7vw;
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footerLinks {
+        padding: 0;
+        gap: 14px;
+    }
+
+    .linkImg {
+        width: 34px;
+    }
+
+    .footerParagraph {
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
 }

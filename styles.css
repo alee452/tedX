@@ -58,7 +58,7 @@ body {
 .headerButton {
     cursor: pointer;
     color: #ACACAC;
-    text-decoration: none;    
+    text-decoration: none;
 }
 
 .background {
@@ -109,7 +109,7 @@ body {
     align-items: center;
     gap: 4vw;
     scroll-margin-top: 7vh;
-    
+
     position: relative;
     z-index: -2;
     pointer-events: auto;
@@ -302,7 +302,10 @@ body {
     height: auto;
 }
 
-#Line1, #Line2, #ticketSquareShape, #buynow {
+#Line1,
+#Line2,
+#ticketSquareShape,
+#buynow {
     cursor: pointer;
 }
 
@@ -316,9 +319,9 @@ body {
     cursor: text;
 }
 
-#Line1:hover ~ #ticketSquareShape,
-#Line2:hover ~ #ticketSquareShape,
-#buynow:hover ~ #ticketSquareShape,
+#Line1:hover~#ticketSquareShape,
+#Line2:hover~#ticketSquareShape,
+#buynow:hover~#ticketSquareShape,
 #ticketSquareShape:hover {
     transform: rotate(11deg);
 }
@@ -363,4 +366,160 @@ body {
 
 .footerLink:hover {
     color: white;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+    .header {
+        height: auto;
+        min-height: 58px;
+        justify-content: end;
+        font-size: 13px;
+        padding: 9px 0;
+        box-sizing: border-box;
+    }
+
+    .headerButtons {
+        width: min(94vw, 430px);
+        padding: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 7px 14px;
+    }
+
+    .heroBanner {
+        height: 100svh;
+    }
+
+    .header1 {
+        font-size: 12px;
+        padding-left: 7vw;
+        margin: 0 0 8px;
+    }
+
+    .title {
+        font-size: clamp(52px, 16vw, 82px);
+        padding-left: 7vw;
+        line-height: .9;
+    }
+
+    .tedxSection {
+        height: auto;
+        min-height: 0;
+        padding: 64px 7vw;
+        box-sizing: border-box;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 32px;
+    }
+
+    .verticalTedX {
+        width: 100%;
+    }
+
+    .header2 {
+        font-size: 36px;
+        line-height: .95;
+    }
+
+    .subtitle1 {
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    .paragraph,
+    .paragraph2 {
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .paragraph {
+        margin: 16px 0 20px;
+    }
+
+    .learnMore,
+    .learnMoreInverted {
+        width: 142px;
+        height: 44px;
+        font-size: 12px;
+    }
+
+    .video {
+        width: 100%;
+    }
+
+    .star {
+        width: 38vw;
+        height: auto;
+        top: -4vh;
+        left: -19vw;
+    }
+
+    .triangle {
+        width: 37vw;
+        height: auto;
+        bottom: -5vw;
+        right: -22vw;
+    }
+
+    .tedSection {
+        height: auto;
+        min-height: 0;
+        padding: 72px 7vw;
+        box-sizing: border-box;
+    }
+
+    .paragraph2 {
+        width: 100%;
+        margin: 18px 0 4px;
+        text-align: left;
+    }
+
+    .square {
+        width: 48vw;
+        height: auto;
+        left: -31vw;
+        top: -1vw;
+    }
+
+    .circle {
+        width: 33vw;
+        right: -18vw;
+        bottom: -8vw;
+    }
+
+    .ticketsSection {
+        height: 44vh;
+        min-height: 270px;
+    }
+
+    .ticketSquare {
+        width: 82vw;
+    }
+
+    .footer {
+        height: auto;
+        min-height: 150px;
+        padding: 24px 7vw;
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footerLinks {
+        padding: 0;
+        gap: 14px;
+    }
+
+    .linkImg {
+        width: 34px;
+    }
+
+    .footerParagraph {
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
 }

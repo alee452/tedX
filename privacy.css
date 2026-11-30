@@ -26,7 +26,7 @@ body {
     background-color: white;
 
     display: flex;
-  flex-direction: column;
+    flex-direction: column;
 }
 
 .header {
@@ -53,7 +53,7 @@ body {
 .headerButton {
     cursor: pointer;
     color: black;
-    text-decoration: none;    
+    text-decoration: none;
 }
 
 .column {
@@ -63,7 +63,7 @@ body {
     margin: 0;
     padding-bottom: 5vh;
 
-     flex: 1 0 auto;
+    flex: 1 0 auto;
 }
 
 .title {
@@ -133,4 +133,82 @@ li {
 
 .footerLink:hover {
     color: white;
+}
+
+@media (max-width: 700px) {
+    .header {
+        height: auto;
+        min-height: 58px;
+        justify-content: end;
+        font-size: 13px;
+        padding: 9px 0;
+        box-sizing: border-box;
+    }
+
+    .headerButtons {
+        width: min(94vw, 430px);
+        padding: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 7px 14px;
+    }
+
+    .column {
+        padding: 94px 7vw 46px;
+        box-sizing: border-box;
+    }
+
+    .title {
+        font-size: 48px;
+        line-height: .9;
+        padding: 0;
+    }
+
+    .heading {
+        padding: 0;
+        margin-top: 32px;
+        font-size: 21px;
+    }
+
+    .paragraph {
+        width: 100%;
+        padding: 0;
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    ul {
+        padding-left: 22px;
+    }
+
+    li {
+        font-size: 15px;
+        line-height: 1.55;
+    }
+
+    .footer {
+        height: auto;
+        min-height: 150px;
+        padding: 24px 7vw;
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footerLinks {
+        padding: 0;
+        gap: 14px;
+    }
+
+    .linkImg {
+        width: 34px;
+    }
+
+    .footerParagraph {
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
 }

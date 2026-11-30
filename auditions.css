@@ -55,7 +55,7 @@ body {
 .headerButton {
     cursor: pointer;
     color: #ACACAC;
-    text-decoration: none;    
+    text-decoration: none;
 }
 
 .background {
@@ -89,6 +89,8 @@ body {
     font-family: bernoru;
     font-size: 10vw;
     color: white;
+    margin: 0;
+    padding: 0;
 }
 
 .footer {
@@ -143,7 +145,10 @@ body {
     height: auto;
 }
 
-#Line1, #Line2, #ticketSquareShape, #buynow {
+#Line1,
+#Line2,
+#ticketSquareShape,
+#buynow {
     cursor: pointer;
 }
 
@@ -157,9 +162,9 @@ body {
     cursor: text;
 }
 
-#Line1:hover ~ #ticketSquareShape,
-#Line2:hover ~ #ticketSquareShape,
-#buynow:hover ~ #ticketSquareShape,
+#Line1:hover~#ticketSquareShape,
+#Line2:hover~#ticketSquareShape,
+#buynow:hover~#ticketSquareShape,
 #ticketSquareShape:hover {
     transform: rotate(11deg);
 }
@@ -186,11 +191,103 @@ body {
 
 .verticalContainer {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
 }
 
 .heading {
-    font-family: dmsans;
-    font-size: 3vw;
+    font-family: canvasans;
+    font-size: 2.5vw;
+    margin: 0;
+    padding: 0;
     text-align: center;
+}
+
+@media (max-width: 700px) {
+    .header {
+        height: auto;
+        min-height: 58px;
+        justify-content: end;
+        font-size: 13px;
+        padding: 9px 0;
+        box-sizing: border-box;
+    }
+
+    .headerButtons {
+        width: min(94vw, 430px);
+        padding: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 7px 14px;
+    }
+
+    .heroBanner,
+    .background,
+    .overlay {
+        height: 62svh;
+    }
+
+    .title {
+        font-size: clamp(48px, 14vw, 74px);
+        text-align: center;
+        line-height: .9;
+        margin: 0 7vw;
+    }
+
+    .formContainer2 {
+        width: 100%;
+        padding: 34px 0;
+        flex-direction: column;
+    }
+
+    .verticalContainter,
+    .verticalContainer {
+        width: 100%;
+    }
+
+    .heading {
+        font-size: 24px;
+        line-height: 1.1;
+        margin: 0 7vw 18px;
+    }
+
+    .formContainer1 {
+        width: calc(100% - 28px);
+        margin: 16px 14px;
+        padding: 18px 0;
+        border-radius: 10px;
+        overflow: hidden;
+        justify-content: center;
+    }
+
+    .formContainer1 iframe,
+    .verticalContainter iframe,
+    .verticalContainer iframe {
+        max-width: 100%;
+    }
+
+    .footer {
+        height: auto;
+        min-height: 150px;
+        padding: 24px 7vw;
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footerLinks {
+        padding: 0;
+        gap: 14px;
+    }
+
+    .linkImg {
+        width: 34px;
+    }
+
+    .footerParagraph {
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
 }

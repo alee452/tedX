@@ -55,7 +55,7 @@ body {
 .headerButton {
     cursor: pointer;
     color: #ACACAC;
-    text-decoration: none;    
+    text-decoration: none;
 }
 
 .background {
@@ -126,6 +126,7 @@ body {
 .footerLink:hover {
     color: white;
 }
+
 .role {
     font-family: canvasans;
     color: #E62225;
@@ -193,4 +194,91 @@ body {
     flex-direction: column;
     justify-content: center;
     padding-top: 0.5vw;
+}
+
+@media (max-width: 700px) {
+    .header {
+        height: auto;
+        min-height: 58px;
+        justify-content: end;
+        font-size: 13px;
+        padding: 9px 0;
+        box-sizing: border-box;
+    }
+
+    .headerButtons {
+        width: min(94vw, 430px);
+        padding: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 7px 14px;
+    }
+
+    .heroBanner,
+    .background,
+    .overlay {
+        height: 62svh;
+    }
+
+    .title {
+        font-size: clamp(58px, 17vw, 86px);
+        text-align: center;
+        line-height: .9;
+    }
+
+    .wrapper {
+        width: 100%;
+    }
+
+    .column2 {
+        gap: 30px 20px;
+        padding: 42px 5vw;
+        box-sizing: border-box;
+        align-items: flex-start;
+    }
+
+    .row {
+        width: calc(50% - 10px);
+    }
+
+    .image {
+        width: 100%;
+        max-width: 160px;
+    }
+
+    .role,
+    .name {
+        font-size: 13px;
+        line-height: 1.2;
+    }
+
+    .column {
+        padding-top: 8px;
+    }
+
+    .footer {
+        height: auto;
+        min-height: 150px;
+        padding: 24px 7vw;
+        box-sizing: border-box;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .footerLinks {
+        padding: 0;
+        gap: 14px;
+    }
+
+    .linkImg {
+        width: 34px;
+    }
+
+    .footerParagraph {
+        margin: 0;
+        padding: 0;
+        font-size: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
 }
