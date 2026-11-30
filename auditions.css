@@ -162,3 +162,23 @@ body {
 #ticketSquareShape:hover {
     transform: rotate(11deg);
 }
+
+.formContainer1 {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    background-color: #fddee1;
+    border-radius: 1vw;
+    margin: 1vw;
+    margin-top: 2vh;
+    margin-bottom: 2vh;
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+}
+
+.formContainer2 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
